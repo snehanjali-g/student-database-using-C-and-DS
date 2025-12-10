@@ -1,2 +1,20 @@
 # student-database-using-C-and-DS
-Student Record Management System built in C using single linked lists. Supports adding, deleting, modifying, sorting, displaying, reversing, and saving student records. Includes file-based database handling and modular code structure with multiple source files. Designed as a menu-driven console application for efficient student data management.
+
+This is a mini-project in C using **Single Linked List**, designed to manage
+student records with features like adding, deleting, searching, modifying, sorting, saving, and reversing records.
+
+## Features
+- Add New Student Record
+- Delete by Roll No / Name
+- Modify Record Fields
+- Display Students Table
+- Sort by Name / Percentage
+- Save Records to File (student.dat)
+- Load Records from File
+- Reverse Entire List
+- Delete All Records
+
+## Requirements
+- GCC Compiler
+- Linux or Windows (MinGW / WSL)
+
